@@ -1,7 +1,7 @@
 <!-- 
-:large_green_circle:
+:green_circle:
 :construction:
-:large_red_circle:
+:red_circle:
 ![number%](https://progress-bar.xyz/number)
 -->
 
