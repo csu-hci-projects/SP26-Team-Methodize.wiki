@@ -23,4 +23,6 @@ Mid-Air Writing Capabilities | :construction: | ![20%](https://progress-bar.xyz/
 Virtual keyboard Capabilities | :construction: | ![10%](https://progress-bar.xyz/10) | using the controllers (poke I think) or hand (poke) the sticky note can display text typed by the user. The size of the font can be changed and the text should not go outside the bounds of the sticky note |
 Can be placed on whiteboard & calendar | 🔴 | ![0%](https://progress-bar.xyz/0) | Sticky note can be attached to the whiteboard object and the calendar object |
 
+WIP
+
 
