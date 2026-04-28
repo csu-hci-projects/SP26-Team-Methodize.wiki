@@ -7,7 +7,7 @@
 -->
 
 ## Total Project Progress
-![40%](https://progress-bar.xyz/40)
+![40%](https://progress-bar.xyz/40?width=500)
 
 ## Project Deliverables
 
