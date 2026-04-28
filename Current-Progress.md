@@ -33,6 +33,7 @@ Controller Ray Drawing Capabilities | :construction: | ![95%](https://progress-b
 Virutal Object w/ Virtual Hands Drawing Capabilities | :construction: | ![30%](https://progress-bar.xyz/30) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |
 Virtual Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Virutal eraser object can be used to erase drawings on whiteboards|
 Controller Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Controllers can press the `B` button to erase while hovering over drawn areas|
+Flip Able Mechanism  |:red_circle:|![0%](https://progress-bar.xyz/0)|Whiteboard can be flipped to swap from the calendar side to the blank side|
 
 
 
