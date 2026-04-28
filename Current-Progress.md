@@ -23,7 +23,14 @@ Controller Ray Drawing Capabilities | :construction: | ![95%](https://progress-b
 Placeable stickynotes | 🚧  | ![90%](https://progress-bar.xyz/90) | Sticky note can be placed in the environment |
 Virutal Object w/ Virtual Hands Drawing Capabilities | :construction: | ![30%](https://progress-bar.xyz/30) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |
 
+### Core Whiteboard Features
 
-WIP
+| Feature | Status | Progress | Details |
+|---------|--------|----------|---------|
+Controller Ray Drawing Capabilities | :construction: | ![95%](https://progress-bar.xyz/95) | Controllers can draw using the near far interactor.|
+Virutal Object w/ Virtual Hands Drawing Capabilities | :construction: | ![30%](https://progress-bar.xyz/30) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |
+Virtual Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Virutal eraser object can be used to erase drawings on whiteboards|
+Controller Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Controllers can press the `B` button to erase while hovering over drawn areas|
+
 
 
