@@ -6,6 +6,9 @@
 |:red_circle:|![0%](https://progress-bar.xyz/0)||
 -->
 
+## Total Project Progress
+![40%](https://progress-bar.xyz/40)
+
 ## Project Deliverables
 
 * Sticky Note
