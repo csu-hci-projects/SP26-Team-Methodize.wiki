@@ -54,6 +54,6 @@ Basic Structure|:green_circle:|![100%](https://progress-bar.xyz/100)|Simple stru
 Basic Furnishing|:green_circle:|![100%](https://progress-bar.xyz/100)|Basic furnishings (doors, windows, temp feature objects) all accurately scaled|
 XR Rig|:green_circle:|![100%](https://progress-bar.xyz/100)|XR rig with all required interactors and other required objects|
 Realistic Skybox|:green_circle:|![100%](https://progress-bar.xyz/100)|Realistic sky box added to the scene|
-Accurate Materials|:construction:|![90%](https://progress-bar.xyz/90)|Each object (door, wall, furniture, etc) has accurate material that looks good|
-Advanced Furnishing|:construction:|![75%](https://progress-bar.xyz/75)|More advanced furniture (tables, chairs, rugs, shelves, etc) added to the scene|
-|:red_circle:|![0%](https://progress-bar.xyz/0)||
+Advanced Furnishing|:construction:|![75%](https://progress-bar.xyz/75)|More advanced furniture (tables, chairs, rugs, shelves, etc) added to the scene and add proper materials to each object|
+Basic Outdoor Creation|:red_circle:|![0%](https://progress-bar.xyz/0)|Create basic terrain and basic objects that can be seen through the window|
+Advanced Outdoor Furnishing|:red_circle:|![0%](https://progress-bar.xyz/0)|Add more advanced outdoor objects (trees, grass, fence, etc) and add proper materials to each object|
