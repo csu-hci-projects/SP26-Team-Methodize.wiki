@@ -18,7 +18,7 @@
 | Feature | Status | Progress | Details |
 |---------|--------|----------|---------|
 Hand interactivity | :green_circle:| ![100%](https://progress-bar.xyz/100) | Hand can interact with the sticky note object (pick up, drop, place, etc) using the grab interactable|
-Controller interactivity | :green_circle:| ![100%](https://progress-bar.xyz/100) |  |
+Controller interactivity | :green_circle:| ![100%](https://progress-bar.xyz/100) | Controllers can interact with the sticky note object (pick up, drop, place, etc) using near far interactors |
 Controller Ray Drawing Capabilities | :construction: | ![95%](https://progress-bar.xyz/95) | Controllers can draw using the near far interactor.|
 Placeable stickynotes | 🚧  | ![90%](https://progress-bar.xyz/90) | Sticky note can be placed in the environment |
 Virutal Object w/ Virtual Hands Drawing Capabilities | :construction: | ![30%](https://progress-bar.xyz/30) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |
