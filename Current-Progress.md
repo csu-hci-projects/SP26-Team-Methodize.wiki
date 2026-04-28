@@ -3,6 +3,7 @@
 :construction:
 :red_circle:
 ![number%](https://progress-bar.xyz/number)
+|:red_circle:|![0%](https://progress-bar.xyz/0)||
 -->
 
 ## Project Deliverables
@@ -36,4 +37,23 @@ Controller Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Controllers ca
 Flip Able Mechanism  |:red_circle:|![0%](https://progress-bar.xyz/0)|Whiteboard can be flipped to swap from the calendar side to the whiteboard side|
 
 
+### Core Calendar Features
+| Feature | Status | Progress | Details |
+|---------|--------|----------|---------|
+Day View|:red_circle:|![0%](https://progress-bar.xyz/0)|Format depicting all hours of one day, name of the day, etc. All views will be modeled similarly to the google calendar views|
+Week View|:red_circle:|![0%](https://progress-bar.xyz/0)|Format depicting all days of one week with basic hour marks |
+Month View|:red_circle:|![0%](https://progress-bar.xyz/0)|Format depicting all days of one month |
+Year View|:red_circle:|![0%](https://progress-bar.xyz/0)|Format depicting all months of one year|
+View Cycle Button|:red_circle:|![0%](https://progress-bar.xyz/0)|On the calendar, either a physical button or a 2D drawn arrow (more immersive) will cycle between each view|
+Day/Week/Month/Year Cycle Button|:red_circle:|![0%](https://progress-bar.xyz/0)|For each view, a way to cycle between what day/week/month/year is displayed |
 
+### Core Environment Features
+| Feature | Status | Progress | Details |
+|---------|--------|----------|---------|
+Basic Structure|:green_circle:|![100%](https://progress-bar.xyz/100)|Simple structure of the room (walls, floor, ceiling) with realistic proportions and designated areas for each feature|
+Basic Furnishing|:green_circle:|![100%](https://progress-bar.xyz/100)|Basic furnishings (doors, windows, temp feature objects) all accurately scaled|
+XR Rig|:green_circle:|![100%](https://progress-bar.xyz/100)|XR rig with all required interactors and other required objects|
+Realistic Skybox|:green_circle:|![100%](https://progress-bar.xyz/100)|Realistic sky box added to the scene|
+Accurate Materials|:construction:|![90%](https://progress-bar.xyz/90)|Each object (door, wall, furniture, etc) has accurate material that looks good|
+Advanced Furnishing|:construction:|![75%](https://progress-bar.xyz/75)|More advanced furniture (tables, chairs, rugs, shelves, etc) added to the scene|
+|:red_circle:|![0%](https://progress-bar.xyz/0)||
