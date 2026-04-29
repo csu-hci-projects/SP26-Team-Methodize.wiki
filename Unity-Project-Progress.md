@@ -6,8 +6,8 @@
 |:red_circle:|![0%](https://progress-bar.xyz/0)||
 -->
 
-## Total Project Progress
-![40%](https://progress-bar.xyz/40?width=1200)
+## Total Project Progress Estimate
+![52%](https://progress-bar.xyz/52?width=1200)
 
 ## Project Deliverables
 
