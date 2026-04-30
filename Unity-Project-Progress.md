@@ -23,8 +23,8 @@
 |---------|--------|----------|---------|------------|
 Hand interactivity | :green_circle:| ![100%](https://progress-bar.xyz/100) | Hand can interact with the sticky note object (pick up, drop, place, etc) using the grab interactable|Easy|
 Controller interactivity | :green_circle:| ![100%](https://progress-bar.xyz/100) | Controllers can interact with the sticky note object (pick up, drop, place, etc) using near far interactors |Easy|
-Controller Ray Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Controllers can draw using the near far interactor.|Brutal|
-Virutal Object w/ Virtual Hands Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Easy|
+Controller Ray Drawing Capabilities | 🚧  | ![60%](https://progress-bar.xyz/60) | Controllers can draw using the near far interactor.|Brutal :(|
+Virutal Object w/ Virtual Hands Drawing Capabilities | 🚧  | ![60%](https://progress-bar.xyz/60) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Hard|
 Placeable stickynotes | 🚧  | ![90%](https://progress-bar.xyz/90) | Sticky note can be placed in the environment |Easy|
 Deletion Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be deleted by some means idk haven't gotten that far|Easy/Medium|
 Spawning Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be spawned by selecting or grabbing the pad|Medium/Hard|
@@ -33,8 +33,8 @@ Spawning Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes 
 
 | Feature | Status | Progress | Details | Difficulty |
 |---------|--------|----------|---------|------------|
-Controller Ray Drawing Capabilities | 🚧  | ![70%](https://progress-bar.xyz/70) | Controllers can draw using the near far interactor.|iwtkms|
-Virutal Object w/ Virtual Hands Drawing Capabilities | 🚧   | ![70%](https://progress-bar.xyz/70) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Easy|
+Controller Ray Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Controllers can draw using the near far interactor.|Brutal|
+Virutal Object w/ Virtual Hands Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Easy|
 Virtual Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Virutal eraser object can be used to erase drawings on whiteboards|Easy|
 Controller Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Controllers can press the `B` button to erase while hovering over drawn areas|Easy|
 Flip Able Mechanism  |:red_circle:|![0%](https://progress-bar.xyz/0)|Whiteboard can be flipped to swap from the calendar side to the whiteboard side|Medium|
