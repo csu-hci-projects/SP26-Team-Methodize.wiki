@@ -7,7 +7,7 @@
 -->
 
 ## Total Project Progress Estimate
-![52%](https://progress-bar.xyz/52?width=1200)
+![70%](https://progress-bar.xyz/70?width=1200)
 
 ## Project Deliverables
 
