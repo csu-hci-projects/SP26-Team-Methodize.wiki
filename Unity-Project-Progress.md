@@ -36,8 +36,9 @@ Spawning Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes 
 Controller Ray Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Controllers can draw using the near far interactor.|Brutal|
 Virutal Object w/ Virtual Hands Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Easy|
 Flip Able Mechanism  |:green_circle:|![100%](https://progress-bar.xyz/100)|Whiteboard can be flipped to swap from the calendar side to the whiteboard side|Hard|
+Controller Eraser |🚧|![30%](https://progress-bar.xyz/30)|Controllers can change brush color to background color |Medium|
 Virtual Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Virutal eraser object can be used to erase drawings on whiteboards|Easy|
-Controller Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Controllers can press the `B` button to erase while hovering over drawn areas|Easy|
+
 
 
 
@@ -45,9 +46,9 @@ Controller Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Controllers ca
 
 | Feature | Status | Progress | Details | Difficulty |
 |---------|--------|----------|---------|------------|
+Month View|:green_circle:|![100%](https://progress-bar.xyz/100)|Format depicting all days of one month |Medium|
 Day View|:red_circle:|![0%](https://progress-bar.xyz/0)|Format depicting all hours of one day, name of the day, etc. All views will be modeled similarly to the google calendar views|Medium|
 Week View|:red_circle:|![0%](https://progress-bar.xyz/0)|Format depicting all days of one week with basic hour marks |Medium|
-Month View|:red_circle:|![0%](https://progress-bar.xyz/0)|Format depicting all days of one month |Medium|
 Year View|:red_circle:|![0%](https://progress-bar.xyz/0)|Format depicting all months of one year|Medium|
 View Cycle Button|:red_circle:|![0%](https://progress-bar.xyz/0)|On the calendar, either a physical button or a 2D drawn arrow (more immersive) will cycle between each view|Easy|
 Day/Week/Month/Year Cycle Button|:red_circle:|![0%](https://progress-bar.xyz/0)|For each view, a way to cycle between what day/week/month/year is displayed |Easy|
@@ -68,11 +69,8 @@ If I have time or get bored I may add some of these
 
 | Feature | Status | Progress | Details | Difficulty |
 |---------|--------|----------|---------|------------|
-Accurate Calendar|:red_circle:|![0%](https://progress-bar.xyz/0)|For each view, all days will be labeled accurately using calendar formulas |Medium-Brutal|
 Crumple able Sticky Notes|:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be crumpled with virutal hands and can be thrown into a trash can to delete them |Medium-Brutal|
 Customizable Sticky Note Color|:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be set to different colors within the environment for better organization|Easy-Medium|
 Customizable Sticky Note Size|:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be scaled to different sizes|Medium-Hard|
 Different Drawing Colors|:red_circle:|![0%](https://progress-bar.xyz/0)|Drawing color can be changed for controller drawing and different marker objects will have various colors|Easy|
-Custom Assets|:red_circle:|![0%](https://progress-bar.xyz/0)|Swap downloaded assets to ones created by myself.|Hard-Brutal|
 Better Sticky Note Attaching|:red_circle:|![0%](https://progress-bar.xyz/0)|Add an easier & more polished way to attach sticky notes to the calendar/whiteboard. (not 100% sure what this would be) |Medium-Hard|
-Maintain Sticky Note Positions during Calendar View Swaps|:red_circle:|![0%](https://progress-bar.xyz/0)|When the calendar view is swapped, sticky notes stuck on that view will only be visible on that view and will maintain their position when swapped back. |Medium-Brutal|
