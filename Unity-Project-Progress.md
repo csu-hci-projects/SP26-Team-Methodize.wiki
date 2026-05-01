@@ -35,9 +35,10 @@ Spawning Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes 
 |---------|--------|----------|---------|------------|
 Controller Ray Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Controllers can draw using the near far interactor.|Brutal|
 Virutal Object w/ Virtual Hands Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Easy|
+Flip Able Mechanism  |:green_circle:|![100%](https://progress-bar.xyz/100)|Whiteboard can be flipped to swap from the calendar side to the whiteboard side|Hard|
 Virtual Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Virutal eraser object can be used to erase drawings on whiteboards|Easy|
 Controller Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Controllers can press the `B` button to erase while hovering over drawn areas|Easy|
-Flip Able Mechanism  |:red_circle:|![0%](https://progress-bar.xyz/0)|Whiteboard can be flipped to swap from the calendar side to the whiteboard side|Medium|
+
 
 
 ### Core Calendar Features
