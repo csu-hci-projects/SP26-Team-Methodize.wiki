@@ -48,9 +48,10 @@ Virtual Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Virutal eraser ob
 |---------|--------|----------|---------|------------|
 Month View|:green_circle:|![100%](https://progress-bar.xyz/100)|Format depicting all days of one month |Medium|
 Day View|:red_circle:|![0%](https://progress-bar.xyz/0)|Format depicting all hours of one day, name of the day, etc. All views will be modeled similarly to the google calendar views|Medium|
+View Cycle Button|🚧 |![10%](https://progress-bar.xyz/10)|On the calendar, either a physical button or a 2D drawn arrow (more immersive) will cycle between each view|Easy|
 Week View|:red_circle:|![0%](https://progress-bar.xyz/0)|Format depicting all days of one week with basic hour marks |Medium|
 Year View|:red_circle:|![0%](https://progress-bar.xyz/0)|Format depicting all months of one year|Medium|
-View Cycle Button|🚧 |![10%](https://progress-bar.xyz/10)|On the calendar, either a physical button or a 2D drawn arrow (more immersive) will cycle between each view|Easy|
+
 
 ### Core Environment Features
 | Feature | Status | Progress | Details | Difficulty |
