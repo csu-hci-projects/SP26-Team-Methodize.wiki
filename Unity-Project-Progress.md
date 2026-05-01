@@ -23,9 +23,9 @@
 |---------|--------|----------|---------|------------|
 Hand interactivity | :green_circle:| ![100%](https://progress-bar.xyz/100) | Hand can interact with the sticky note object (pick up, drop, place, etc) using the grab interactable|Easy|
 Controller interactivity | :green_circle:| ![100%](https://progress-bar.xyz/100) | Controllers can interact with the sticky note object (pick up, drop, place, etc) using near far interactors |Easy|
-Controller Ray Drawing Capabilities | 🚧  | ![60%](https://progress-bar.xyz/60) | Controllers can draw using the near far interactor.|Brutal :(|
-Virutal Object w/ Virtual Hands Drawing Capabilities | 🚧  | ![60%](https://progress-bar.xyz/60) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Hard|
-Placeable stickynotes | 🚧  | ![90%](https://progress-bar.xyz/90) | Sticky note can be placed in the environment |Easy|
+Controller Ray Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Controllers can draw using the near far interactor.|Brutal :(|
+Placeable stickynotes |:green_circle:| ![100%](https://progress-bar.xyz/100) | Sticky note can be placed in the environment |Easy|
+Virutal Object w/ Virtual Hands Drawing Capabilities | 🚧  | ![80%](https://progress-bar.xyz/80) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Hard|
 Deletion Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be deleted by some means idk haven't gotten that far|Easy/Medium|
 Spawning Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be spawned by selecting or grabbing the pad|Medium/Hard|
 
