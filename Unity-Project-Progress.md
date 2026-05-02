@@ -37,7 +37,7 @@ Controller interactivity | :green_circle:| ![100%](https://progress-bar.xyz/100)
 Controller Ray Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Controllers can draw using the near far interactor.|Brutal|
 Placeable stickynotes |:green_circle:| ![100%](https://progress-bar.xyz/100) | Sticky note can be placed in the environment |Easy|
 Virutal Object w/ Virtual Hands Drawing Capabilities | 🚧  | ![80%](https://progress-bar.xyz/80) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Hard|
-Deletion Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be deleted by some means idk haven't gotten that far|Easy/Medium|
+Deletion Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be deleted|Easy/Medium|
 Spawning Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be spawned by selecting or grabbing the pad|Medium/Hard|
 
 ### Core Whiteboard Features
