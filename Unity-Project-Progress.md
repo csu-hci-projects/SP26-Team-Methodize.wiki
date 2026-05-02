@@ -4,6 +4,17 @@
 :red_circle:
 ![number%](https://progress-bar.xyz/number)
 |:red_circle:|![0%](https://progress-bar.xyz/0)||
+
+### Extra Features / Additions
+If I have time or get bored I may add some of these
+
+| Feature | Status | Progress | Details | Difficulty |
+|---------|--------|----------|---------|------------|
+Crumple able Sticky Notes|:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be crumpled with virutal hands and can be thrown into a trash can to delete them |Medium-Brutal|
+Customizable Sticky Note Color|:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be set to different colors within the environment for better organization|Easy-Medium|
+Customizable Sticky Note Size|:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be scaled to different sizes|Medium-Hard|
+Different Drawing Colors|:red_circle:|![0%](https://progress-bar.xyz/0)|Drawing color can be changed for controller drawing and different marker objects will have various colors|Easy|
+Better Sticky Note Attaching|:red_circle:|![0%](https://progress-bar.xyz/0)|Add an easier & more polished way to attach sticky notes to the calendar/whiteboard. (not 100% sure what this would be) |Medium-Hard|
 -->
 
 ## Total Project Progress Estimate
@@ -64,13 +75,4 @@ Advanced Furnishing|:construction:|![75%](https://progress-bar.xyz/75)|More adva
 Basic Outdoor Creation|:red_circle:|![0%](https://progress-bar.xyz/0)|Create basic terrain and basic objects that can be seen through the window|Medium/Hard|
 Advanced Outdoor Furnishing|:red_circle:|![0%](https://progress-bar.xyz/0)|Add more advanced outdoor objects (trees, grass, fence, etc) and add proper materials to each object|Medium|
 
-### Extra Features / Additions
-If I have time or get bored I may add some of these
 
-| Feature | Status | Progress | Details | Difficulty |
-|---------|--------|----------|---------|------------|
-Crumple able Sticky Notes|:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be crumpled with virutal hands and can be thrown into a trash can to delete them |Medium-Brutal|
-Customizable Sticky Note Color|:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be set to different colors within the environment for better organization|Easy-Medium|
-Customizable Sticky Note Size|:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be scaled to different sizes|Medium-Hard|
-Different Drawing Colors|:red_circle:|![0%](https://progress-bar.xyz/0)|Drawing color can be changed for controller drawing and different marker objects will have various colors|Easy|
-Better Sticky Note Attaching|:red_circle:|![0%](https://progress-bar.xyz/0)|Add an easier & more polished way to attach sticky notes to the calendar/whiteboard. (not 100% sure what this would be) |Medium-Hard|
