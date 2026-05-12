@@ -18,7 +18,7 @@ Better Sticky Note Attaching|:red_circle:|![0%](https://progress-bar.xyz/0)|Add 
 -->
 
 ## Total Project Progress Estimate
-![70%](https://progress-bar.xyz/70?width=1200)
+![90%](https://progress-bar.xyz/90?width=1200)
 
 ## Project Deliverables
 
@@ -36,9 +36,9 @@ Hand interactivity | :green_circle:| ![100%](https://progress-bar.xyz/100) | Han
 Controller interactivity | :green_circle:| ![100%](https://progress-bar.xyz/100) | Controllers can interact with the sticky note object (pick up, drop, place, etc) using near far interactors |Easy|
 Controller Ray Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Controllers can draw using the near far interactor.|Brutal|
 Placeable stickynotes |:green_circle:| ![100%](https://progress-bar.xyz/100) | Sticky note can be placed in the environment |Easy|
-Virutal Object w/ Virtual Hands Drawing Capabilities | 🚧  | ![80%](https://progress-bar.xyz/80) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Hard|
-Deletion Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be deleted|Easy/Medium|
-Spawning Mechanism |:red_circle:|![0%](https://progress-bar.xyz/0)|Sticky notes can be spawned by selecting or grabbing the pad|Medium/Hard|
+Virutal Object w/ Virtual Hands Drawing Capabilities | 🟢| ![100%](https://progress-bar.xyz/100) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Hard|
+Deletion Mechanism |:green_circle:|![100%](https://progress-bar.xyz/100)|Sticky notes can be deleted|Easy/Medium|
+Spawning Mechanism |:green_circle:|![100%](https://progress-bar.xyz/100)|Sticky notes can be spawned by selecting or grabbing the pad|Medium/Hard|
 
 ### Core Whiteboard Features
 
