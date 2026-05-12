@@ -47,8 +47,8 @@ Spawning Mechanism |:green_circle:|![100%](https://progress-bar.xyz/100)|Sticky 
 Controller Ray Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Controllers can draw using the near far interactor.|Brutal|
 Virutal Object w/ Virtual Hands Drawing Capabilities | :green_circle: | ![100%](https://progress-bar.xyz/100) | Using virtual hands, picking up a virtual marker object allows drawing on selected surfaces. |Easy|
 Flip Able Mechanism  |:green_circle:|![100%](https://progress-bar.xyz/100)|Whiteboard can be flipped to swap from the calendar side to the whiteboard side|Hard|
-Controller Eraser |🚧|![30%](https://progress-bar.xyz/30)|Controllers can change brush color to background color |Medium|
-Virtual Eraser |:red_circle:|![0%](https://progress-bar.xyz/0)|Virutal eraser object can be used to erase drawings on whiteboards|Easy|
+Controller Eraser |:green_circle:|![100%](https://progress-bar.xyz/100)|Controllers can change brush color to background color |Medium|
+Virtual Eraser |:green_circle:|![100%](https://progress-bar.xyz/100)|Virutal eraser object can be used to erase drawings on whiteboards|Easy|
 
 
 
